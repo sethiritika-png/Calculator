@@ -1,2 +1,5 @@
-this is making a new calculator project
+
+this is making a new calculator repository
+
+aws learning session
 
